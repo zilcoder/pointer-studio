@@ -1,0 +1,366 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Каже браузеру прирівняти ширину сайту до фізичної ширини екрана телефона (width=device-width) і не наближати його штучно (initial-scale=1). -->
+    <title>POINTER — Студія комплексних вебрішень</title>
+    <meta name="description" content="Студія комплексних вебрішень POINTER. Проєктуємо зручні інтерфейси, розробляємо корпоративні сайти, інтернет-магазини та платформи.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="header__logo">
+                <img src="img/logo.png" alt="Логотип веб-студії Pointer" width="230" height="90">
+            </a>
+
+            <!--  Чекбокс, який зберігає стан (відкрито/закрито) -->
+            <input class="nav-toggle" type="checkbox" id="nav-toggle">
+
+            <!-- Кнопка "МЕНЮ" (label прив'язаний до чекбокса через for="nav-toggle") -->
+            <label class="burger" for="nav-toggle" aria-label="Відкрити меню">
+                <div class="burger__icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="burger__text">МЕНЮ</div>
+            </label>
+
+            <!--  Саме меню, яке ми будемо ховати/показувати -->
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#about" class="nav__link">Про нас</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link">Послуги</a></li>
+                    <li class="nav__item"><a href="#portfolio" class="nav__link">Портфоліо</a></li>
+                    <li class="nav__item"><a href="#contacts" class="nav__link">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header__wave"></div>
+    </header>
+
+    <main class="main">
+
+        <!-- 1. ГОЛОВНИЙ ЕКРАН (HERO) -->
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__text">
+                    <h1 class="hero__title">
+                        МИ - <span class="text-accent">ТВОЄ РІШЕННЯ ДЛЯ РОЗРОБКИ</span> НАЙКРАЩОГО ВЕБ-ПРОЄКТУ
+                    </h1>
+                    <p class="hero__desc">
+                        <span class="text-underline">POINTER</span> — студія комплексних вебрішень. Перетворюємо складні бізнес-задачі на зручні цифрові продукти. Проєктуємо логічні інтерфейси та пишемо чистий код. <span class="text-accent">Наш фокус:</span> бездоганна адаптивність, швидкість завантаження та стабільна логіка роботи.
+                    </p>
+                </div>
+                <div class="hero__photo">
+                    <a href="#form" class="btn btn--primary btn--hero">ОБГОВОРИТИ<br>ПРОЄКТ</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="hero-video">
+            <video class="hero-video__media" src="video/abstract-video.mp4" autoplay muted loop playsinline></video>
+
+            <div class="container hero-video__inner">
+                <h2 class="hero-video__title">Атмосфера, у яку хочеться повертатись</h2>
+                <p>Працюємо над кожною деталлю, щоб ваш цифровий продукт працював на результат.</p>
+            </div>
+        </section>
+
+        <!-- 2. СЕКЦІЯ "ПОСЛУГИ" / ЦІНОВІ ПАКЕТИ (SERVICES) -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2 class="services__title">МИ ПРОПОНУЄМО</h2>
+
+                <div class="cards">
+                    <article class="card">
+                        <h3 class="card__title">Корпоративний<br>сайт</h3>
+                        <span class="card__price">Від 1000 $</span>
+                        <span class="card__term">Термін: 3–4 тижні</span>
+                        <ul class="card__list">
+                            <li>Окрема сторінка під кожну послугу</li>
+                            <li>Розділ новин та блогу компанії</li>
+                            <li>Адаптивна верстка та базова SEO-оптимізація</li>
+                        </ul>
+                        <a href="#form" class="btn btn--ghost card__btn">ОБГОВОРИТИ</a>
+                    </article>
+
+                    <article class="card card--featured">
+                        <span class="card__badge">Найпопулярніше</span>
+                        <h3 class="card__title">Інтернет-<br>магазин</h3>
+                        <span class="card__price">Від 2500 $</span>
+                        <span class="card__term">Термін: 6–8 тижнів</span>
+                        <ul class="card__list">
+                            <li>Зручний каталог із фільтрами товарів</li>
+                            <li>Кошик та швидке оформлення замовлення</li>
+                            <li>Підключення онлайн-оплати карткою</li>
+                            <li>Інтеграція модулів доставки</li>
+                        </ul>
+                        <a href="#form" class="btn btn--primary card__btn">ОБГОВОРИТИ</a>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">Платформа,<br>портал або<br>кабінет</h3>
+                        <span class="card__price">Від 3800 $</span>
+                        <span class="card__term">Термін: 10–11 тижнів</span>
+                        <ul class="card__list">
+                            <li>Особисті кабінети користувачів</li>
+                            <li>Системи навчання або внутрішнього обліку</li>
+                            <li>Індивідуальна бізнес-логіка під ваші процеси</li>
+                        </ul>
+                        <a href="#form" class="btn btn--ghost card__btn">ОБГОВОРИТИ</a>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">Лендинг</h3>
+                        <span class="card__price">Від 500 $</span>
+                        <span class="card__term">Термін: 2–3 тижні</span>
+                        <ul class="card__list">
+                            <li>Структура під конкретний продукт чи послугу</li>
+                            <li>Максимальна швидкість завантаження</li>
+                            <li>Форма швидкого збору заявок</li>
+                        </ul>
+                        <a href="#form" class="btn btn--ghost card__btn">ОБГОВОРИТИ</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. СЕКЦІЯ "ДОВІРА" (TRUST/CLIENTS) -->
+        <section class="clients">
+            <div class="container">
+                <h2 class="clients__title">КОМПАНІЇ, ЯКІ НАМ ДОВІРЯЮТЬ</h2>
+
+                <div class="clients__grid">
+                    <div class="clients__item">Apartel</div>
+                    <div class="clients__item">Power 4U</div>
+                    <div class="clients__item">Insight</div>
+                    <div class="clients__item">Prosperity</div>
+                    <div class="clients__item">Mountain Residence</div>
+                    <div class="clients__item">Veres Hill</div>
+                    <div class="clients__item">Ecotech Invest</div>
+                    <div class="clients__item">Sea4U</div>
+                    <div class="clients__item">MBA</div>
+                    <div class="clients__item">Direct Help</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. СЕКЦІЯ "ПЕРЕВАГИ" (FEATURES) -->
+        <section class="features">
+            <div class="container">
+                <h2 class="features__title">ЧОМУ ВАРТО ОБРАТИ НАС</h2>
+                <div class="features__grid">
+
+                    <article class="feature-card">
+                        <div class="feature-card__header">
+                            <span class="feature-card__number">01</span>
+                            <h3 class="feature-card__title">Комунікація без посередників</h3>
+                        </div>
+                        <p class="feature-card__text">Жодних менеджерів, які грають у «зіпсований телефон». Ви напряму спілкуєтеся з тими, хто безпосередньо пише код і малює дизайн вашого проєкту.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-card__header">
+                            <span class="feature-card__number">02</span>
+                            <h3 class="feature-card__title">Дедлайни — закон, а не орієнтир</h3>
+                        </div>
+                        <p class="feature-card__text">Ми не обіцяємо «зробити Amazon за тиждень», щоб просто взяти замовлення. Оцінюємо задачі технічно адекватно і здаємо роботу рівно в ті терміни, про які домовилися на старті.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-card__header">
+                            <span class="feature-card__number">03</span>
+                            <h3 class="feature-card__title">Швидкість, яка утримує клієнтів</h3>
+                        </div>
+                        <p class="feature-card__text">Важкі сайти, що вантажаться по 10 секунд — це втрачені гроші. Ми оптимізуємо запити до сервера та фронтенд так, щоб сторінки відкривалися миттєво навіть при слабкому мобільному інтернеті.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-card__header">
+                            <span class="feature-card__number">04</span>
+                            <h3 class="feature-card__title">Адаптивність, а не просто стиснення</h3>
+                        </div>
+                        <p class="feature-card__text">Ваш проєкт не просто «якось влізе» в екран телефону. Ми перезбираємо UX під кожну роздільну здатність, щоб користуватися сервісом було однаково зручно як на широкому моніторі, так і на старому смартфоні.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-card__header">
+                            <span class="feature-card__number">05</span>
+                            <h3 class="feature-card__title">Системний аналіз замість малювання</h3>
+                        </div>
+                        <p class="feature-card__text">Не робимо дизайн заради лайків на Behance. Спочатку ми аналізуємо логіку бізнес-процесів і структуруємо дані, а вже потім створюємо інтерфейс, де кожна кнопка має сенс і працює без збоїв.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-card__header">
+                            <span class="feature-card__number">06</span>
+                            <h3 class="feature-card__title">Архітектура без «костилів»</h3>
+                        </div>
+                        <p class="feature-card__text">Ми не збираємо сайти з випадкових плагінів, які ламаються після оновлення. Пишемо чистий код і проєктуємо надійні бази даних, щоб бекенд витримував реальні навантаження, а проєкт легко масштабувався.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦІЯ "ЕТАПИ РОЗРОБКИ" (ТАБЛИЦЯ) 5 лаба -->
+        <section id="process" class="process">
+            <div class="container">
+                <h2 class="process__title">ЕТАПИ РОЗРОБКИ ПРОЄКТУ</h2>
+
+                <div class="table-wrapper">
+                    <table class="process-table">
+                        <caption class="process-table__caption">Орієнтовний план та терміни виконання робіт над вебпроєктом</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Етап</th>
+                                <th scope="col">Що входить у роботу</th>
+                                <th scope="col">Тривалість</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">01. Аналіз та бриф</th>
+                                <td>Вивчення бізнес-задач, аналіз конкурентів, складання технічного завдання та структури сайту.</td>
+                                <td>2–3 дні</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">02. UI/UX-проєктування</th>
+                                <td>Створення прототипів сторінок, розробка адаптивного дизайну під десктоп і смартфони.</td>
+                                <td>5–7 днів</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">03. Верстка та розробка</th>
+                                <td>Написання чистого HTML/CSS-коду, налаштування форм, адаптивності та оптимізація медіа.</td>
+                                <td>7–14 днів</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">04. Тестування та запуск</th>
+                                <td>Перевірка швидкості завантаження, коректності роботи на різних пристроях та перенесення на хостинг.</td>
+                                <td>2–3 дні</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!--  НОВА СЕКЦІЯ З КАРТИНКОЮ ТУТ -->
+        <!-- ===================================== -->
+        <section class="media-section">
+            <div class="container">
+                <div class="media-section__content">
+                    <h2>Проєктуємо майбутнє</h2>
+                    <p>Працюємо над кожною деталлю, щоб ваш цифровий продукт працював на результат.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. СЕКЦІЯ "ФОРМА" (CONTACT FORM) 5 лаба -->
+        <section id="form" class="contact-section">
+            <div class="container">
+                <h2 class="contact-section__title">Залиш нам свої контакти, а ми обов'язково зв'яжемось з тобою</h2>
+
+                <form action="https://formspree.io/f/xppdlkro" method="post" class="form">
+                    <!--method="post" — задає спосіб відправки (як передавати дані).-->
+                    <!-- Тема листа, який прийде на пошту -->
+                    <input type="hidden" name="_subject" value="Нова заявка з сайту POINTER">
+
+                    <!-- Приховане поле-пастка від спам-ботів -->
+                    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute; left:-9999px">
+                    <div class="form__icon">
+                        <img src="img/form.png" alt="Іконка" width="24" height="24" loading="lazy" decoding="async">
+                    </div>
+
+                    <fieldset class="form__group">
+                        <legend class="form__legend">Ваші контакти</legend>
+
+                        <div class="form__row">
+                            <label class="form__label" for="client-name">Ім'я</label>
+                            <input class="form__field" type="text" id="client-name" name="name" placeholder="Олександр" minlength="2" required>
+                        </div>
+
+                        <div class="form__row">
+                            <label class="form__label" for="client-phone">Телефон</label>
+                            <input class="form__field" type="tel" id="client-phone" name="phone" placeholder="+380 68 000 00 00" pattern="^\+?[0-9\s\-\(\)]{10,18}$" required>
+                        </div>
+
+                        <div class="form__row">
+                            <span class="form__label">Як з вами зв'язатися</span>
+                            <div class="form__radio-group">
+                                <label class="form__radio">
+                                    <input type="radio" name="contact_method" value="telegram" checked>
+                                    <span>Telegram</span>
+                                </label>
+                                <label class="form__radio">
+                                    <input type="radio" name="contact_method" value="call">
+                                    <span>Дзвінок</span>
+                                </label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset class="form__group">
+                        <legend class="form__legend">Деталі проєкту</legend>
+
+                        <div class="form__row">
+                            <label class="form__label" for="project-type">Тип проєкту</label>
+                            <select class="form__field" id="project-type" name="project_type">
+                                <option value="landing">Лендинг (від 500 $)</option>
+                                <option value="corporate" selected>Корпоративний сайт (від 1000 $)</option>
+                                <option value="shop">Інтернет-магазин (від 2500 $)</option>
+                                <option value="platform">Платформа або портал (від 3800 $)</option>
+                            </select>
+                        </div>
+
+                        <div class="form__row">
+                            <label class="form__label" for="project-comment">Коментар або нік у Telegram</label>
+                            <textarea class="form__field form__textarea" id="project-comment" name="comment" rows="3" placeholder="Наприклад: @username або короткий опис задачі"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <label class="form__checkbox">
+                        <input type="checkbox" name="agree" required>
+                        <span>Погоджуюсь на обробку персональних даних</span>
+                    </label>
+
+                    <button type="submit" class="btn btn--submit">Надіслати</button>
+                </form>
+            </div>
+        </section>
+
+
+        <!-- 5. СЕКЦІЯ "FOOTER"  -->
+    </main>
+
+    <footer class="footer">
+        <div class="footer__wave"></div>
+        <div class="container footer__inner">
+
+            <a href="#" class="logo">
+                <img src="img/logo.png" alt="Логотип Pointer" width="210" height="80">
+            </a>
+
+            <div class="footer__contacts">
+                <div class="footer__contact-item">
+                    <img src="img/icon-instagram.png" alt="Іконка Instagram" class="footer__icon" width="18" height="18" loading="lazy" decoding="async">
+                    <a href="https://instagram.com/web.pointer" class="footer__link">web.pointer</a>
+                </div>
+                <div class="footer__contact-item">
+                    <img src="img/icon-adress.png" alt="Іконка локації" class="footer__icon" width="18" height="18" loading="lazy" decoding="async">
+                    <div class="footer__lines">
+                        <a href="tel:+3800688541615" class="footer__link">(+380) 068 854 16 15</a>
+                        <address class="footer__address">м. Львів, вул. Митрополита Андрія, 5</address>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

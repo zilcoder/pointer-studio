@@ -168,6 +168,15 @@ p {
 
 .hero__title {
     animation: fade-up 0.5s ease-out both;
+    text-align: center;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .hero__title {
+        font-size: 36px;
+        line-height: 1.15;
+    }
 }
 
 .hero__desc {

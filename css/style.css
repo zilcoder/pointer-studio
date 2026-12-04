@@ -168,15 +168,6 @@ p {
 
 .hero__title {
     animation: fade-up 0.5s ease-out both;
-    text-align: center;
-    width: 100%;
-}
-
-@media (max-width: 768px) {
-    .hero__title {
-        font-size: 36px;
-        line-height: 1.15;
-    }
 }
 
 .hero__desc {
@@ -188,7 +179,7 @@ p {
     animation: fade-up 0.5s ease-out 0.2s both;
 }
 
-
+І
 
 /* ---------- 8. Картки Послуг та Кнопки (UI-компоненти) ---------- */
 .services {
@@ -991,6 +982,32 @@ p {
 .media-section__content p {
     font-size: 22px;
     line-height: 1.5;
+}
+
+.media-section__content h2 {
+    font-size: 52px;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.media-section__content p {
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+    .media-section {
+        padding: 64px 0;
+    }
+
+    .media-section__content h2 {
+        font-size: 32px;
+        line-height: 1.15;
+    }
+
+    .media-section__content p {
+        font-size: 16px;
+    }
 }
 
 .hero-video {
